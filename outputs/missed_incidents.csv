@@ -1,0 +1,14 @@
+incident_id,type,user_id,start,end,difficulty,description
+GT-011,brute_force,user_047,2026-04-10 04:34:06.027351,2026-04-11 07:47:20.444528,subtle,distributed_spray: 24 failed logins from 8 IP(s) in Dubai over 1800 min
+GT-012,brute_force,user_166,2026-03-26 04:12:28.224213,2026-03-27 07:46:27.026506,subtle,distributed_spray: 24 failed logins from 8 IP(s) in Frankfurt over 1800 min
+GT-022,impossible_travel,user_134,2026-03-18 14:20:56.803669,2026-03-18 19:21:51.986444,subtle,"near_or_slow: login in Chennai 301 min after a login in Bengaluru, no MFA, unknown device"
+GT-024,impossible_travel,user_210,2026-03-05 09:15:17.116533,2026-03-05 14:24:40.715151,subtle,"near_or_slow: login in Mumbai 309 min after a login in Ahmedabad, no MFA, unknown device"
+GT-034,privilege_escalation,user_069,2026-04-09 14:50:54.841146,2026-04-09 14:55:54.841146,subtle,compromised_admin_with_ticket: user_247 added user_069 to Server Operators with ticket CHG-99269
+GT-035,privilege_escalation,user_114,2026-03-25 14:11:28.992416,2026-03-25 14:16:28.992416,subtle,compromised_admin_with_ticket: user_231 added user_114 to Server Operators with ticket CHG-14668
+GT-036,privilege_escalation,user_260,2026-03-19 11:39:37.154218,2026-03-19 11:44:37.154218,subtle,compromised_admin_with_ticket: user_231 added user_260 to Cloud Global Admins with ticket CHG-21793
+GT-046,beaconing,user_250,2026-04-07 08:51:42.925493,2026-04-07 15:18:46.404935,subtle,"heavy_jitter: 26 POSTs to cdn-telemetry-09.example every ~15 min (jitter +/-55%), small uniform payloads"
+GT-047,beaconing,user_119,2026-03-31 08:38:13.787092,2026-03-31 15:00:04.365674,subtle,"heavy_jitter: 26 POSTs to cdn-metrics-10.example every ~15 min (jitter +/-55%), small uniform payloads"
+GT-048,beaconing,user_286,2026-03-27 07:01:06.340355,2026-03-27 11:01:34.330477,subtle,"few_beacons: 9 POSTs to cdn-update-11.example every ~30 min (jitter +/-5%), small uniform payloads"
+GT-058,data_exfiltration,user_020,2026-03-10 20:30:02.253673,2026-03-13 21:03:57.436223,subtle,"low_and_slow: ~112 MB uploaded to drive.google.com over 4 day(s), after hours"
+GT-059,data_exfiltration,user_235,2026-03-09 22:06:44.447105,2026-03-12 21:34:13.818088,subtle,"low_and_slow: ~112 MB uploaded to fileshare-10.example over 4 day(s), after hours"
+GT-060,data_exfiltration,user_232,2026-03-17 21:56:59.504595,2026-03-17 22:12:50.114408,subtle,"small_spike: ~38 MB uploaded to fileshare-11.example over 1 day(s), after hours"

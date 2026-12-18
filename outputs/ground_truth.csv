@@ -1,0 +1,61 @@
+incident_id,type,user_id,start,end,difficulty,description
+GT-001,brute_force,user_036,2026-03-11 03:42:01.130856,2026-03-11 03:57:56.234188,loud,loud: 93 failed logins from 1 IP(s) in Amsterdam over 12 min
+GT-002,brute_force,user_255,2026-04-10 04:02:07.100595,2026-04-10 04:14:02.535430,loud,loud: 98 failed logins from 1 IP(s) in Frankfurt over 12 min
+GT-003,brute_force,user_092,2026-03-27 04:00:17.197695,2026-03-27 04:16:08.555445,loud,loud: 101 failed logins from 1 IP(s) in London over 12 min
+GT-004,brute_force,user_182,2026-03-11 02:14:49.064138,2026-03-11 02:30:11.035105,loud,loud: 69 failed logins from 1 IP(s) in Frankfurt over 12 min
+GT-005,brute_force,user_215,2026-03-20 03:50:49.334060,2026-03-20 04:33:19.630876,medium,medium: 37 failed logins from 1 IP(s) in London over 40 min
+GT-006,brute_force,user_235,2026-04-07 00:34:20.192997,2026-04-07 01:16:20.294954,medium,medium: 30 failed logins from 1 IP(s) in London over 40 min
+GT-007,brute_force,user_053,2026-04-08 03:23:44.490409,2026-04-08 04:02:48.643520,medium,medium: 28 failed logins from 1 IP(s) in Frankfurt over 40 min
+GT-008,brute_force,user_256,2026-03-10 03:25:10.534257,2026-03-10 04:05:36.659462,medium,medium: 30 failed logins from 1 IP(s) in Frankfurt over 40 min
+GT-009,brute_force,user_220,2026-04-08 04:28:36.274027,2026-04-08 07:18:12.892250,subtle,slow_single_ip: 36 failed logins from 1 IP(s) in London over 180 min
+GT-010,brute_force,user_013,2026-03-13 02:15:45.919318,2026-03-13 04:47:16.092908,subtle,slow_single_ip: 36 failed logins from 1 IP(s) in Frankfurt over 180 min
+GT-011,brute_force,user_047,2026-04-10 04:34:06.027351,2026-04-11 07:47:20.444528,subtle,distributed_spray: 24 failed logins from 8 IP(s) in Dubai over 1800 min
+GT-012,brute_force,user_166,2026-03-26 04:12:28.224213,2026-03-27 07:46:27.026506,subtle,distributed_spray: 24 failed logins from 8 IP(s) in Frankfurt over 1800 min
+GT-013,impossible_travel,user_086,2026-03-06 16:22:46.488849,2026-03-06 17:40:46.973759,loud,"far_fast: login in Frankfurt 78 min after a login in Bengaluru, no MFA, unknown device"
+GT-014,impossible_travel,user_116,2026-03-31 13:39:29.486974,2026-03-31 15:02:53.121780,loud,"far_fast: login in Amsterdam 83 min after a login in Delhi, no MFA, unknown device"
+GT-015,impossible_travel,user_216,2026-03-26 08:56:02.152533,2026-03-26 09:54:02.275711,loud,"far_fast: login in Amsterdam 58 min after a login in Bengaluru, no MFA, unknown device"
+GT-016,impossible_travel,user_024,2026-03-31 09:25:21.372686,2026-03-31 10:14:40.931582,loud,"far_fast: login in Frankfurt 49 min after a login in Delhi, no MFA, unknown device"
+GT-017,impossible_travel,user_016,2026-03-05 13:11:26.911481,2026-03-05 14:16:20.540366,loud,"far_fast: login in Frankfurt 65 min after a login in Chennai, no MFA, unknown device"
+GT-018,impossible_travel,user_109,2026-03-20 10:05:58.470030,2026-03-20 10:48:34.516805,medium,"medium: login in Kathmandu 43 min after a login in Delhi, no MFA, unknown device"
+GT-019,impossible_travel,user_195,2026-03-04 18:31:04.504036,2026-03-04 20:08:58.366955,medium,"medium: login in Singapore 98 min after a login in Bengaluru, no MFA, unknown device"
+GT-020,impossible_travel,user_096,2026-04-02 13:13:35.671606,2026-04-02 13:46:02.151149,medium,"medium: login in Kathmandu 32 min after a login in Hyderabad, no MFA, unknown device"
+GT-021,impossible_travel,user_035,2026-03-11 09:58:17.449595,2026-03-11 12:02:15.464342,medium,"medium: login in Singapore 124 min after a login in Bengaluru, no MFA, unknown device"
+GT-022,impossible_travel,user_134,2026-03-18 14:20:56.803669,2026-03-18 19:21:51.986444,subtle,"near_or_slow: login in Chennai 301 min after a login in Bengaluru, no MFA, unknown device"
+GT-023,impossible_travel,user_038,2026-03-09 09:19:24.250337,2026-03-09 11:59:15.752761,subtle,"near_or_slow: login in Bengaluru 160 min after a login in Hyderabad, no MFA, unknown device"
+GT-024,impossible_travel,user_210,2026-03-05 09:15:17.116533,2026-03-05 14:24:40.715151,subtle,"near_or_slow: login in Mumbai 309 min after a login in Ahmedabad, no MFA, unknown device"
+GT-025,privilege_escalation,user_068,2026-03-10 02:18:36.307499,2026-03-10 02:23:36.307499,loud,off_hours_no_ticket: user_030 added user_068 to Server Operators with no change ticket
+GT-026,privilege_escalation,user_226,2026-03-23 02:48:26.011442,2026-03-23 02:53:26.011442,loud,off_hours_no_ticket: user_024 added user_226 to Cloud Global Admins with no change ticket
+GT-027,privilege_escalation,user_155,2026-03-10 03:00:40.821016,2026-03-10 03:05:40.821016,loud,off_hours_no_ticket: user_057 added user_155 to Server Operators with no change ticket
+GT-028,privilege_escalation,user_214,2026-03-31 02:20:25.854131,2026-03-31 02:25:25.854131,loud,off_hours_no_ticket: user_167 added user_214 to Enterprise Admins with no change ticket
+GT-029,privilege_escalation,user_174,2026-03-09 14:35:01.020091,2026-03-09 14:40:01.020091,medium,non_admin_actor: user_174 added user_174 to Enterprise Admins with no change ticket
+GT-030,privilege_escalation,user_234,2026-03-12 14:26:53.713024,2026-03-12 14:31:53.713024,medium,non_admin_actor: user_234 added user_234 to Enterprise Admins with no change ticket
+GT-031,privilege_escalation,user_066,2026-03-26 15:34:55.758399,2026-03-26 15:39:55.758399,medium,non_admin_actor: user_066 added user_066 to Domain Admins with no change ticket
+GT-032,privilege_escalation,user_032,2026-03-09 05:39:40.277064,2026-03-09 05:44:40.277064,loud,service_account: svc_backup added user_032 to Backup Operators with no change ticket
+GT-033,privilege_escalation,user_162,2026-03-27 04:58:57.255480,2026-03-27 05:03:57.255480,loud,service_account: svc_backup added user_162 to Backup Operators with no change ticket
+GT-034,privilege_escalation,user_069,2026-04-09 14:50:54.841146,2026-04-09 14:55:54.841146,subtle,compromised_admin_with_ticket: user_247 added user_069 to Server Operators with ticket CHG-99269
+GT-035,privilege_escalation,user_114,2026-03-25 14:11:28.992416,2026-03-25 14:16:28.992416,subtle,compromised_admin_with_ticket: user_231 added user_114 to Server Operators with ticket CHG-14668
+GT-036,privilege_escalation,user_260,2026-03-19 11:39:37.154218,2026-03-19 11:44:37.154218,subtle,compromised_admin_with_ticket: user_231 added user_260 to Cloud Global Admins with ticket CHG-21793
+GT-037,beaconing,user_268,2026-03-06 07:11:57.032737,2026-03-06 15:11:30.814801,loud,"tight_interval: 49 POSTs to cdn-update-00.example every ~10 min (jitter +/-3%), small uniform payloads"
+GT-038,beaconing,user_163,2026-04-06 07:23:31.673953,2026-04-06 20:37:28.249313,loud,"tight_interval: 54 POSTs to cdn-telemetry-01.example every ~15 min (jitter +/-3%), small uniform payloads"
+GT-039,beaconing,user_155,2026-03-23 08:48:21.887082,2026-03-23 13:28:11.070310,loud,"tight_interval: 29 POSTs to cdn-sync-02.example every ~10 min (jitter +/-3%), small uniform payloads"
+GT-040,beaconing,user_075,2026-03-19 07:43:54.316951,2026-03-19 19:13:35.198523,loud,"tight_interval: 47 POSTs to cdn-telemetry-03.example every ~15 min (jitter +/-3%), small uniform payloads"
+GT-041,beaconing,user_214,2026-03-20 08:12:40.871605,2026-03-20 22:00:10.306711,loud,"tight_interval: 56 POSTs to cdn-metrics-04.example every ~15 min (jitter +/-3%), small uniform payloads"
+GT-042,beaconing,user_021,2026-03-18 07:42:38.781991,2026-03-18 16:36:42.803023,medium,"moderate_jitter: 28 POSTs to cdn-sync-05.example every ~20 min (jitter +/-18%), small uniform payloads"
+GT-043,beaconing,user_134,2026-03-11 08:14:21.383561,2026-03-11 14:15:41.695771,medium,"moderate_jitter: 26 POSTs to cdn-sync-06.example every ~15 min (jitter +/-18%), small uniform payloads"
+GT-044,beaconing,user_287,2026-03-12 08:00:20.473392,2026-03-12 15:34:09.903493,medium,"moderate_jitter: 32 POSTs to cdn-update-07.example every ~15 min (jitter +/-18%), small uniform payloads"
+GT-045,beaconing,user_281,2026-03-17 07:25:39.216774,2026-03-17 17:23:51.452824,medium,"moderate_jitter: 31 POSTs to cdn-telemetry-08.example every ~20 min (jitter +/-18%), small uniform payloads"
+GT-046,beaconing,user_250,2026-04-07 08:51:42.925493,2026-04-07 15:18:46.404935,subtle,"heavy_jitter: 26 POSTs to cdn-telemetry-09.example every ~15 min (jitter +/-55%), small uniform payloads"
+GT-047,beaconing,user_119,2026-03-31 08:38:13.787092,2026-03-31 15:00:04.365674,subtle,"heavy_jitter: 26 POSTs to cdn-metrics-10.example every ~15 min (jitter +/-55%), small uniform payloads"
+GT-048,beaconing,user_286,2026-03-27 07:01:06.340355,2026-03-27 11:01:34.330477,subtle,"few_beacons: 9 POSTs to cdn-update-11.example every ~30 min (jitter +/-5%), small uniform payloads"
+GT-049,data_exfiltration,user_186,2026-03-16 21:53:06.153568,2026-03-16 22:46:20.688015,loud,"large_spike: ~676 MB uploaded to paste-upload-00.example over 1 day(s), after hours"
+GT-050,data_exfiltration,user_007,2026-03-05 22:18:14.913283,2026-03-05 23:00:34.352015,loud,"large_spike: ~2260 MB uploaded to drive.google.com over 1 day(s), after hours"
+GT-051,data_exfiltration,user_121,2026-04-03 21:48:01.749561,2026-04-03 22:52:18.945899,loud,"large_spike: ~645 MB uploaded to drive.google.com over 1 day(s), after hours"
+GT-052,data_exfiltration,user_014,2026-03-30 21:32:40.861850,2026-03-30 22:33:05.120534,loud,"large_spike: ~791 MB uploaded to paste-upload-03.example over 1 day(s), after hours"
+GT-053,data_exfiltration,user_210,2026-03-06 19:33:09.586940,2026-03-06 20:14:39.944069,loud,"large_spike: ~820 MB uploaded to drive.google.com over 1 day(s), after hours"
+GT-054,data_exfiltration,user_260,2026-03-17 21:40:07.638375,2026-03-17 22:43:34.018345,medium,"moderate_spike: ~192 MB uploaded to fileshare-05.example over 1 day(s), after hours"
+GT-055,data_exfiltration,user_253,2026-04-02 20:57:37.089499,2026-04-02 21:42:15.524881,medium,"moderate_spike: ~274 MB uploaded to paste-upload-06.example over 1 day(s), after hours"
+GT-056,data_exfiltration,user_050,2026-03-12 20:46:21.382752,2026-03-12 22:23:26.241562,medium,"moderate_spike: ~341 MB uploaded to drive.google.com over 1 day(s), after hours"
+GT-057,data_exfiltration,user_187,2026-03-25 21:17:58.643215,2026-03-25 22:21:27.854659,medium,"moderate_spike: ~212 MB uploaded to fileshare-08.example over 1 day(s), after hours"
+GT-058,data_exfiltration,user_020,2026-03-10 20:30:02.253673,2026-03-13 21:03:57.436223,subtle,"low_and_slow: ~112 MB uploaded to drive.google.com over 4 day(s), after hours"
+GT-059,data_exfiltration,user_235,2026-03-09 22:06:44.447105,2026-03-12 21:34:13.818088,subtle,"low_and_slow: ~112 MB uploaded to fileshare-10.example over 4 day(s), after hours"
+GT-060,data_exfiltration,user_232,2026-03-17 21:56:59.504595,2026-03-17 22:12:50.114408,subtle,"small_spike: ~38 MB uploaded to fileshare-11.example over 1 day(s), after hours"

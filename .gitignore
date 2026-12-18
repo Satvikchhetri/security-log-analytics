@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+# ~30 MB of CSV that `python run_pipeline.py` reproduces exactly from seed 42
+data/generated/*.csv

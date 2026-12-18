@@ -1,0 +1,7 @@
+type,label,injected,alerts,true_positives,false_positives,false_negatives,precision,recall,f1
+brute_force,Brute force,12,14,10,4,2,0.714,0.833,0.769
+impossible_travel,Impossible travel,12,21,10,11,2,0.476,0.833,0.606
+privilege_escalation,Privilege escalation,12,14,9,5,3,0.643,0.75,0.692
+beaconing,Beaconing,12,14,9,5,3,0.643,0.75,0.692
+data_exfiltration,Data exfiltration,12,15,9,6,3,0.6,0.75,0.667
+overall,Overall (all rules),60,78,47,31,13,0.603,0.783,0.681

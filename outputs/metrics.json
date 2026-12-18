@@ -1,0 +1,191 @@
+{
+  "dataset": {
+    "seed": 42,
+    "start": "2026-03-02",
+    "end": "2026-04-15",
+    "days": 45,
+    "users": 300,
+    "it_admins": 11,
+    "auth_events": 28691,
+    "proxy_events": 203343,
+    "admin_events": 485,
+    "injected_incidents": 60,
+    "incidents_per_type": {
+      "beaconing": 12,
+      "brute_force": 12,
+      "data_exfiltration": 12,
+      "impossible_travel": 12,
+      "privilege_escalation": 12
+    },
+    "incidents_per_difficulty": {
+      "loud": 25,
+      "medium": 19,
+      "subtle": 16
+    },
+    "benign_anomalies": 47,
+    "benign_per_kind": {
+      "app_telemetry": 5,
+      "bulk_legit_upload": 6,
+      "emergency_grant": 5,
+      "legitimate_travel": 18,
+      "password_reset": 7,
+      "vpn_egress": 6
+    }
+  },
+  "rules": [
+    {
+      "type": "brute_force",
+      "label": "Brute force",
+      "injected": 12,
+      "alerts": 14,
+      "true_positives": 10,
+      "false_positives": 4,
+      "false_negatives": 2,
+      "precision": 0.714,
+      "recall": 0.833,
+      "f1": 0.769
+    },
+    {
+      "type": "impossible_travel",
+      "label": "Impossible travel",
+      "injected": 12,
+      "alerts": 21,
+      "true_positives": 10,
+      "false_positives": 11,
+      "false_negatives": 2,
+      "precision": 0.476,
+      "recall": 0.833,
+      "f1": 0.606
+    },
+    {
+      "type": "privilege_escalation",
+      "label": "Privilege escalation",
+      "injected": 12,
+      "alerts": 14,
+      "true_positives": 9,
+      "false_positives": 5,
+      "false_negatives": 3,
+      "precision": 0.643,
+      "recall": 0.75,
+      "f1": 0.692
+    },
+    {
+      "type": "beaconing",
+      "label": "Beaconing",
+      "injected": 12,
+      "alerts": 14,
+      "true_positives": 9,
+      "false_positives": 5,
+      "false_negatives": 3,
+      "precision": 0.643,
+      "recall": 0.75,
+      "f1": 0.692
+    },
+    {
+      "type": "data_exfiltration",
+      "label": "Data exfiltration",
+      "injected": 12,
+      "alerts": 15,
+      "true_positives": 9,
+      "false_positives": 6,
+      "false_negatives": 3,
+      "precision": 0.6,
+      "recall": 0.75,
+      "f1": 0.667
+    },
+    {
+      "type": "overall",
+      "label": "Overall (all rules)",
+      "injected": 60,
+      "alerts": 78,
+      "true_positives": 47,
+      "false_positives": 31,
+      "false_negatives": 13,
+      "precision": 0.603,
+      "recall": 0.783,
+      "f1": 0.681
+    }
+  ],
+  "recall_by_difficulty": [
+    {
+      "difficulty": "loud",
+      "injected": 25,
+      "caught": 25,
+      "recall": 1.0
+    },
+    {
+      "difficulty": "medium",
+      "injected": 19,
+      "caught": 19,
+      "recall": 1.0
+    },
+    {
+      "difficulty": "subtle",
+      "injected": 16,
+      "caught": 3,
+      "recall": 0.188
+    }
+  ],
+  "false_positives_by_cause": {
+    "bulk_legit_upload": 6,
+    "vpn_egress": 6,
+    "emergency_grant": 5,
+    "secondary_alert_brute_force": 5,
+    "app_telemetry": 5,
+    "password_reset": 4
+  },
+  "alerts_per_day": 1.73,
+  "isolation_forest": {
+    "user_days": 9647,
+    "incident_user_days": 67,
+    "flagged": 78,
+    "true_positives": 41,
+    "false_positives": 37,
+    "false_negatives": 26,
+    "precision": 0.526,
+    "recall": 0.612,
+    "f1": 0.566,
+    "incident_days_rules_missed_but_model_flagged": 12,
+    "missed_incidents_with_a_flagged_day": 9,
+    "queue": {
+      "25": {
+        "incident_days": 18,
+        "precision_at_k": 0.72
+      },
+      "50": {
+        "incident_days": 30,
+        "precision_at_k": 0.6
+      },
+      "100": {
+        "incident_days": 43,
+        "precision_at_k": 0.43
+      },
+      "200": {
+        "incident_days": 56,
+        "precision_at_k": 0.28
+      }
+    },
+    "caught_by_type": {
+      "brute_force": 13,
+      "data_exfiltration": 10,
+      "privilege_escalation": 8,
+      "beaconing": 7,
+      "impossible_travel": 3
+    }
+  },
+  "example_alerts": {
+    "beacon_alert": "AL-071",
+    "exfil_alert": "AL-003"
+  },
+  "reports_written": 78,
+  "charts": [
+    "01_incident_timeline.png",
+    "02_detection_performance.png",
+    "03_confusion_by_type.png",
+    "04_beaconing_example.png",
+    "05_exfiltration_example.png",
+    "06_isolation_forest_queue.png",
+    "07_alert_volume.png"
+  ],
+  "runtime_seconds": 63.7
+}
